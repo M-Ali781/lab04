@@ -1,0 +1,22 @@
+﻿:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+.layout-container {
+  display: flex;
+  min-height: calc(100vh - 76px);
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  background-color: #f0f2f5;
+}
+
+@media (max-width: 768px) {
+  .layout-container {
+    flex-direction: column;
+  }
+}
